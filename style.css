@@ -4,7 +4,7 @@
 :root {
   /* Brand palette, taken from the logo */
   --ink: #0B0B0B;          /* logo black */
-  --wine: #800020;         /* logo burgundy */
+  --wine: #923e3e;         /* logo burgundy */
   --wine-deep: #4A0A12;    /* darker burgundy (sub menu, shadows) */
   --cream: #F4F1EA;        /* logo background */
   --bone: #DDD6C8;         /* borders / dividers */
@@ -309,12 +309,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .site-footer nav a { text-decoration: none; font-weight: 700; font-size: .92rem; }
 .site-footer nav a:hover { color: var(--sand); }
 .copy { width: var(--page); margin: 0 auto; color: var(--muted-on-dark); font-size: .85rem; }
-.credit {
-  text-align: center;
-  font-size: 0.8rem;
-  opacity: 0.7;
-  margin-top: 0.25rem;
-}
+
 /* ============ RESPONSIVE ============ */
 @media (max-width: 900px) {
   .burger { display: block; }
