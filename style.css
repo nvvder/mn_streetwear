@@ -4,7 +4,7 @@
 :root {
   /* Brand palette, taken from the logo */
   --ink: #0B0B0B;          /* logo black */
-  --wine: #efefef;         /* logo burgundy */
+  --wine: #800020;         /* logo burgundy */
   --wine-deep: #4A0A12;    /* darker burgundy (sub menu, shadows) */
   --cream: #F4F1EA;        /* logo background */
   --bone: #DDD6C8;         /* borders / dividers */
