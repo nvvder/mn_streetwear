@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | MN Streetwear</title>
+  <meta name="description" content="Your MN Streetwear cart.">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input type="checkbox" id="nav-toggle" class="sr-only" aria-label="Open menu">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MN Streetwear home"><span class="brand-name" style="font-family: Georgia, 'Times New Roman', serif;">MN Streetwear</span></a>
+    <label for="nav-toggle" class="burger" aria-label="Menu"><span></span></label>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home Page</a>
+      <div class="nav-item">
+        <a href="products.html" class="has-sub">Products</a>
+        <div class="subnav" aria-label="Product categories"><div class="subnav-inner"><a href="tracksuits.html">Tracksuit Sets</a><a href="hoodies.html">Oversized Hoodies</a><a href="jackets.html">Jackets</a><a href="pants.html">Pants</a><a href="caps.html">Embroidered Caps</a></div></div>
+      </div>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="cart.html" class="nav-cart" aria-label="Cart Page" aria-current="page">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21.5 8H6"/><circle cx="10" cy="20.5" r="1.4"/><circle cx="18" cy="20.5" r="1.4"/></svg>
+        <span class="cart-label">Cart Page</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-head">
+      <p class="crumbs"><a href="index.html">Home</a> / Cart</p>
+      <h1>Your cart</h1>
+      <p class="lede">Tick the pieces you want, choose color, size and quantity, add your details and send the order.</p>
+    </section>
+    <div class="stitch" aria-hidden="true"></div>
+    <section class="section section-tight">
+      <form class="cart-form" action="mailto:orders@mnstreetwear.com" method="post" enctype="text/plain">
+        <ul class="cart-list">
+      <li class="cart-row" id="tracksuit">
+        <label class="pick"><input type="checkbox" name="item" value="Tracksuit Set"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Tracksuit Set to order</span></label>
+        <img src="assets/products/tracksuit-1.jpg" alt="Tracksuit Set">
+        <div class="cart-info"><h3>Tracksuit Set</h3><p class="spec">Tracksuit Sets &middot; EGP 000</p></div>
+        <label>Color<select name="tracksuit-color"><option>Black / Cream</option><option>White / Black</option></select></label>
+        <label>Size<select name="tracksuit-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="tracksuit-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="hoodie">
+        <label class="pick"><input type="checkbox" name="item" value="Oversized Hoodie"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Oversized Hoodie to order</span></label>
+        <img src="assets/products/hoodie-1.jpg" alt="Oversized Hoodie">
+        <div class="cart-info"><h3>Oversized Hoodie</h3><p class="spec">Oversized Hoodies &middot; EGP 000</p></div>
+        <label>Color<select name="hoodie-color"><option>Black</option><option>Burgundy</option><option>White</option></select></label>
+        <label>Size<select name="hoodie-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="hoodie-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="varsity">
+        <label class="pick"><input type="checkbox" name="item" value="Varsity Jacket"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Varsity Jacket to order</span></label>
+        <img src="assets/products/varsity-1.jpg" alt="Varsity Jacket">
+        <div class="cart-info"><h3>Varsity Jacket</h3><p class="spec">Jackets &middot; EGP 000</p></div>
+        <label>Color<select name="varsity-color"><option>Black / Cream</option><option>Beige / Cream</option></select></label>
+        <label>Size<select name="varsity-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="varsity-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="leather">
+        <label class="pick"><input type="checkbox" name="item" value="Leather Jacket"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Leather Jacket to order</span></label>
+        <img src="assets/products/leather-1.jpg" alt="Leather Jacket">
+        <div class="cart-info"><h3>Leather Jacket</h3><p class="spec">Jackets &middot; EGP 000</p></div>
+        <label>Color<select name="leather-color"><option>Black</option><option>Burgundy</option></select></label>
+        <label>Size<select name="leather-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="leather-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="denim">
+        <label class="pick"><input type="checkbox" name="item" value="Denim Jacket"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Denim Jacket to order</span></label>
+        <img src="assets/products/denim-1.jpg" alt="Denim Jacket">
+        <div class="cart-info"><h3>Denim Jacket</h3><p class="spec">Jackets &middot; EGP 000</p></div>
+        <label>Color<select name="denim-color"><option>Washed Black</option><option>Washed Grey</option></select></label>
+        <label>Size<select name="denim-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="denim-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="puffer">
+        <label class="pick"><input type="checkbox" name="item" value="Puffer Jacket"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Puffer Jacket to order</span></label>
+        <img src="assets/products/puffer-1.jpg" alt="Puffer Jacket">
+        <div class="cart-info"><h3>Puffer Jacket</h3><p class="spec">Jackets &middot; EGP 000</p></div>
+        <label>Color<select name="puffer-color"><option>Black / Cream</option><option>Beige / Cream</option><option>White</option></select></label>
+        <label>Size<select name="puffer-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="puffer-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="wideleg">
+        <label class="pick"><input type="checkbox" name="item" value="Wide Leg Pants"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Wide Leg Pants to order</span></label>
+        <img src="assets/products/wideleg-1.jpg" alt="Wide Leg Pants">
+        <div class="cart-info"><h3>Wide Leg Pants</h3><p class="spec">Pants &middot; EGP 000</p></div>
+        <label>Color<select name="wideleg-color"><option>Black</option><option>White</option></select></label>
+        <label>Size<select name="wideleg-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="wideleg-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="widecargo">
+        <label class="pick"><input type="checkbox" name="item" value="Wide Leg Cargo Pants"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Wide Leg Cargo Pants to order</span></label>
+        <img src="assets/products/widecargo-1.jpg" alt="Wide Leg Cargo Pants">
+        <div class="cart-info"><h3>Wide Leg Cargo Pants</h3><p class="spec">Pants &middot; EGP 000</p></div>
+        <label>Color<select name="widecargo-color"><option>Black / Cream</option><option>Black / Grey</option></select></label>
+        <label>Size<select name="widecargo-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="widecargo-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="baggy">
+        <label class="pick"><input type="checkbox" name="item" value="Super Baggy Cargo"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Super Baggy Cargo to order</span></label>
+        <img src="assets/products/baggy-1.jpg" alt="Super Baggy Cargo">
+        <div class="cart-info"><h3>Super Baggy Cargo</h3><p class="spec">Pants &middot; EGP 000</p></div>
+        <label>Color<select name="baggy-color"><option>Black</option><option>Washed Grey</option></select></label>
+        <label>Size<select name="baggy-size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+        <label>Qty<input type="number" name="baggy-qty" value="1" min="1" max="20"></label>
+      </li>
+      <li class="cart-row" id="cap">
+        <label class="pick"><input type="checkbox" name="item" value="Embroidered Cap"><span class="tick" aria-hidden="true"></span><span class="sr-only">Add Embroidered Cap to order</span></label>
+        <img src="assets/products/cap-1.jpg" alt="Embroidered Cap">
+        <div class="cart-info"><h3>Embroidered Cap</h3><p class="spec">Embroidered Caps &middot; EGP 000</p></div>
+        <label>Color<select name="cap-color"><option>Charcoal</option><option>Burgundy</option><option>Beige</option></select></label>
+        <label>Size<select name="cap-size"><option>One size</option></select></label>
+        <label>Qty<input type="number" name="cap-qty" value="1" min="1" max="20"></label>
+      </li>
+        </ul>
+        <div class="cart-details form">
+          <h2>Delivery details</h2>
+          <label for="cname">Full name</label><input id="cname" name="name" required>
+          <label for="cphone">Phone</label><input id="cphone" name="phone" type="tel" required>
+          <label for="caddr">Address</label><textarea id="caddr" name="address" rows="3" required></textarea>
+          <button class="btn" type="submit">Send order</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="stitch" aria-hidden="true"></div>
+    <div class="footer-row">
+      <p class="footer-brand"><strong>MN Streetwear</strong> Wear your vibe</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home Page</a><a href="cart.html">Cart Page</a><a href="products.html">Products</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <p class="copy">&copy; 2026 MN Streetwear. All rights reserved.</p>
+  </footer>
+</body>
+</html>

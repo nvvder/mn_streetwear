@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MN Streetwear | Wear your vibe</title>
+  <meta name="description" content="MN Streetwear: oversized hoodies, denim jackets, tracksuits, wide-leg pants and caps. Wear your vibe.">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home">
+
+  <!-- Hidden switches (CSS-only interactivity) -->
+  <input type="checkbox" id="skip-intro" class="sr-only" aria-label="Skip intro">
+  <input type="checkbox" id="nav-toggle" class="sr-only" aria-label="Open menu">
+
+  <!-- ============ 3D INTRO ============ -->
+  <section class="intro" aria-label="MN Streetwear intro">
+    <div class="stage">
+      <div class="layer layer-wine"></div>
+      <div class="layer layer-line"></div>
+      <div class="frame">
+        <video autoplay muted playsinline preload="auto" poster="assets/img/poster.jpg">
+          <source src="assets/intro.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+    <label for="skip-intro" class="skip">Skip intro</label>
+  </section>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MN Streetwear home">
+      <span class="brand-name" style="font-family: Georgia, 'Times New Roman', serif;">MN Streetwear</span>
+    </a>
+
+    <label for="nav-toggle" class="burger" aria-label="Menu"><span></span></label>
+
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home Page</a>
+      <div class="nav-item">
+        <a href="products.html" class="has-sub">Products</a>
+        <div class="subnav" aria-label="Product categories">
+          <div class="subnav-inner"><a href="tracksuits.html">Tracksuit Sets</a><a href="hoodies.html">Oversized Hoodies</a><a href="jackets.html">Jackets</a><a href="pants.html">Pants</a><a href="caps.html">Embroidered Caps</a></div>
+        </div>
+      </div>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="cart.html" class="nav-cart" aria-label="Cart Page">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21.5 8H6"/><circle cx="10" cy="20.5" r="1.4"/><circle cx="18" cy="20.5" r="1.4"/></svg>
+        <span class="cart-label">Cart Page</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Wear your vibe.</h1>
+        <p>Oversized fits, clean stitching and the hanger monogram on every piece. Hoodies, denim, tracksuits, wide-leg pants and caps from MN Streetwear.</p>
+        <div class="hero-actions">
+          <a class="btn" href="products.html">Shop products</a>
+          <a class="btn btn-ghost" href="about.html">About the brand</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="logo-card">
+          <img src="assets/img/logo.png" alt="MN Streetwear logo: the letters M and N hanging from a clothes hanger">
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Wear your vibe</span><i></i><span>MN Streetwear</span><i></i>
+        <span>Wear your vibe</span><i></i><span>MN Streetwear</span><i></i>
+        <span>Wear your vibe</span><i></i><span>MN Streetwear</span><i></i>
+        <span>Wear your vibe</span><i></i><span>MN Streetwear</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section" id="products">
+      <div class="section-head">
+        <h2>The collection</h2>
+        <p>Five categories, one signature. Every item carries the MN hanger mark.</p>
+      </div>
+      <div class="stitch" aria-hidden="true"></div>
+
+      <div class="grid">
+
+        <article class="card" id="tracksuit">
+          <figure><a href="tracksuits.html" aria-label="Tracksuit Sets" class="fig-link"><img src="assets/img/tracksuit.jpg" alt="MN black and cream tracksuit set" loading="lazy"></a></figure>
+          <div class="card-body">
+            <h3>Tracksuit Set</h3>
+            <p class="spec">Premium polyester, sports fit</p>
+            <div class="swatches" aria-hidden="true"><span class="sw" style="background:var(--ink)"></span><span class="sw" style="background:var(--card)"></span></div>
+            <div class="buy"><span class="price">EGP 1500</span><a class="btn btn-sm" href="tracksuits.html">View styles</a></div>
+          </div>
+        </article>
+
+        <article class="card" id="hoodie">
+          <figure><a href="hoodies.html" aria-label="Oversized Hoodies" class="fig-link"><img src="assets/img/hoodie.jpg" alt="MN black oversized hoodie" loading="lazy"></a></figure>
+          <div class="card-body">
+            <h3>Oversized Hoodie</h3>
+            <p class="spec">Premium cotton, oversized fit</p>
+            <div class="swatches" aria-hidden="true"><span class="sw" style="background:var(--ink)"></span><span class="sw" style="background:var(--wine)"></span><span class="sw" style="background:var(--card)"></span></div>
+            <div class="buy"><span class="price">EGP 800</span><a class="btn btn-sm" href="hoodies.html">View styles</a></div>
+          </div>
+        </article>
+
+        <article class="card" id="jacket">
+          <figure><a href="jackets.html" aria-label="Jackets" class="fig-link"><img src="assets/img/jacket.jpg" alt="MN washed black denim jacket" loading="lazy"></a></figure>
+          <div class="card-body">
+            <h3>Jackets</h3>
+            <p class="spec">Varsity, leather, denim &amp; puffer</p>
+            <div class="swatches" aria-hidden="true"><span class="sw" style="background:var(--ink)"></span><span class="sw" style="background:var(--wine)"></span><span class="sw" style="background:var(--stone)"></span><span class="sw" style="background:var(--sand)"></span></div>
+            <div class="buy"><span class="price">EGP 1200</span><a class="btn btn-sm" href="jackets.html">View styles</a></div>
+          </div>
+        </article>
+
+        <article class="card" id="pants">
+          <figure><a href="pants.html" aria-label="Pants" class="fig-link"><img src="assets/img/pants.jpg" alt="MN white wide-leg pants with black side panel" loading="lazy"></a></figure>
+          <div class="card-body">
+            <h3>Pants</h3>
+            <p class="spec">Wide leg, cargo &amp; super baggy</p>
+            <div class="swatches" aria-hidden="true"><span class="sw" style="background:var(--ink)"></span><span class="sw" style="background:var(--card)"></span><span class="sw" style="background:var(--stone)"></span></div>
+            <div class="buy"><span class="price">EGP 900</span><a class="btn btn-sm" href="pants.html">View styles</a></div>
+          </div>
+        </article>
+
+        <article class="card" id="cap">
+          <figure><a href="caps.html" aria-label="Embroidered Caps" class="fig-link"><img src="assets/img/cap.jpg" alt="MN charcoal cap with embroidered logo" loading="lazy"></a></figure>
+          <div class="card-body">
+            <h3>Embroidered Cap</h3>
+            <p class="spec">Lightweight, breathable fabric</p>
+            <div class="swatches" aria-hidden="true"><span class="sw" style="background:var(--char)"></span><span class="sw" style="background:var(--wine)"></span><span class="sw" style="background:var(--sand)"></span></div>
+            <div class="buy"><span class="price">EGP 300</span><a class="btn btn-sm" href="caps.html">View styles</a></div>
+          </div>
+        </article>
+
+        <aside class="card card-note">
+          <img src="assets/img/logo.png" alt="">
+          <h3>More drops on the way.</h3>
+          <p>Follow the brand so you don't miss the next release.</p>
+          <a class="btn btn-light btn-sm" href="contact.html">Get in touch</a>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section-dark" id="about">
+      <div class="about">
+        <div class="about-text">
+          <h2>Clothes that speak first.</h2>
+          <p>MN Streetwear is built around one idea: wear your vibe. Our pieces are cut oversized, finished with clean stitching and marked with the hanger monogram, so what you wear says who you are before you do.</p>
+          <p>The dashed line under our logo is a stitch. It runs black into burgundy, and you will find that same detail across every piece we make.</p>
+        </div>
+        <ul class="values">
+          <li><strong>Lightweight fabric</strong><span>Easy to wear all day.</span></li>
+          <li><strong>Breathable design</strong><span>Built to stay comfortable.</span></li>
+          <li><strong>Premium quality</strong><span>Cotton and polyester chosen to last.</span></li>
+          <li><strong>Iconic style</strong><span>One monogram, instantly recognisable.</span></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="stitch" aria-hidden="true"></div>
+    <div class="footer-row">
+      <p class="footer-brand"><strong>MN Streetwear</strong> Wear your vibe</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home Page</a>
+        <a href="cart.html">Cart Page</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <p class="copy">&copy; 2026 MN Streetwear. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
